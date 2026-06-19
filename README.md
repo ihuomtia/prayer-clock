@@ -16,6 +16,10 @@ Prayer Clock is an experiment in remapping an analog clock so its time markers f
 
 Open `index.html` in a browser or serve the directory with any static file server.
 
+## Demo
+
+[Demo site](https://ihuomtia.github.io/prayer-clock/)
+
 ## Contributing
 
 Contributions are welcome.
