@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prayer Clock</title>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <main id="clock-stage" class="clock-stage" aria-label="Prayer cycle clock">
+        <div id="clock-root" class="clock-root"></div>
+      </main>
+
+      <button
+        id="settings-toggle"
+        class="settings-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="settings-drawer"
+        aria-label="Open settings"
+      >
+        &#9881;
+      </button>
+
+      <aside id="settings-drawer" class="settings-drawer" aria-hidden="true"></aside>
+      <div id="app-status" class="app-status" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
